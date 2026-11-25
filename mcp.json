@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "warm-regards": {
+      "url": "https://warmregards.app/api/mcp/v1",
+      "bearer_token_env_var": "WARM_REGARDS_AGENT_KEY"
+    }
+  }
+}

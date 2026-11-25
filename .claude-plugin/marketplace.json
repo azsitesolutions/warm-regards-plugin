@@ -1,0 +1,14 @@
+{
+  "name": "warm-regards",
+  "owner": { "name": "AZ Site Solutions", "url": "https://warmregards.app" },
+  "metadata": { "description": "The Warm Regards plugin for email signature previews." },
+  "plugins": [
+    {
+      "name": "warm-regards",
+      "source": "./",
+      "description": "Make an email signature preview in your Warm Regards account.",
+      "homepage": "https://warmregards.app",
+      "repository": "https://github.com/azsitesolutions/warm-regards-plugin"
+    }
+  ]
+}

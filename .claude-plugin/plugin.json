@@ -1,0 +1,8 @@
+{
+  "name": "warm-regards",
+  "version": "1.0.0",
+  "description": "Make an email signature preview in your Warm Regards account.",
+  "author": { "name": "AZ Site Solutions", "url": "https://warmregards.app" },
+  "homepage": "https://warmregards.app",
+  "repository": "https://github.com/azsitesolutions/warm-regards-plugin"
+}
