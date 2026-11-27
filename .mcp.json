@@ -2,8 +2,7 @@
   "mcpServers": {
     "warm-regards": {
       "type": "http",
-      "url": "https://warmregards.app/api/mcp/v1",
-      "headers": { "Authorization": "Bearer ${WARM_REGARDS_AGENT_KEY:-}" }
+      "url": "https://warmregards.app/mcp"
     }
   }
 }

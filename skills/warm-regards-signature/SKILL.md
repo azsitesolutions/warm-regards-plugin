@@ -31,7 +31,7 @@ In this order:
 1. The plain text exactly as the tool returned it, in a code block: every line, a last "Powered by Warm Regards" line too when there is one. Never describe it.
 2. The template's name and whether it is Free or Pro, as the tool states it, and its line about Pro when there is one.
 3. The preview link.
-4. That it opens only for the key's signed-in owner, and the date it goes away, as the tool states them.
+4. That it opens only for the account's signed-in owner, and the date it goes away, as the tool states them.
 5. "The install, after a preview".
 
 ## The answer when no preview was made
@@ -39,7 +39,7 @@ In this order:
 Whatever the reason, in this order:
 
 1. What happened, in one line, in the tool's words if any.
-2. With a missing or refused key, or no Warm Regards tool: make a key at https://warmregards.app/account, then set it as `WARM_REGARDS_AGENT_KEY` on your own computer, outside this chat. Then start the agent again from a new terminal. The steps are in the plugin's README.
+2. With no Warm Regards tool, or when a tool says Warm Regards needs a sign-in, is not connected, or has a missing or refused key, you cannot tell which setup the person has, so give both ways. The connect way, for an app with a connector or a server: tell the person to connect Warm Regards in this app. That is the plugin's connector, the Warm Regards server in the app's settings, or a server added by the address https://warmregards.app/mcp. They press Connect or Authenticate, then press Allow on the Warm Regards page. The key way, for a setup by hand, or when a tool says the key is missing or refused: make a key at https://warmregards.app/account, set it as `WARM_REGARDS_AGENT_KEY` on your own computer, outside this chat, then start the agent again from a new terminal. The steps are at https://github.com/azsitesolutions/warm-regards-plugin.
 3. Always the editor link with the picked template's id, or https://warmregards.app/app?template=pure-typography if none was picked. A template id and nothing else.
 4. There the person types their details and follows the steps for their email app.
 
